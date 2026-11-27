@@ -33,7 +33,7 @@ Bài cá nhân này có **245 phút thực hành**. Bạn dành 45 phút ở cu�
 
 Tạo cuboid dự đoán, đưa lên CVAT rồi sửa 3 frame tập A để có nhãn tham chiếu. Ghi dự đoán và push báo cáo ở bước 5b trước khi thử nhiều cấu hình. Sau đó dùng cấu hình đã chọn cho 12 frame tập B, sửa nhãn và xuất `ref_B.json`.
 
-Đẩy bài lên repo `K5-L23-DAY14-HoVaTen-MSSV-PointPillarsPrelabel`. Nộp link commit có SHA lên LMS trước **12:00 trưa hôm sau (GMT+7)**. Xem [SUBMISSION.md](SUBMISSION.md) để biết file cần nộp và [RUBRIC.md](RUBRIC.md) để biết cách chấm. Theo dõi tiến độ bằng [CHECKPOINTS.md](CHECKPOINTS.md), đọc [RULES.md](RULES.md) và dùng [mẫu báo cáo cá nhân](report/individual/MSSV_HoTen.md).
+Đẩy bài lên repo `K5-L23-DAY14-HoVaTen-MSSV-PointPillarsPrelabel`. Nộp link commit có SHA lên LMS trước **12:00 trưa hôm sau (GMT+7)**. Xem [SUBMISSION.md](SUBMISSION.md) để biết file cần nộp và [RUBRIC.md](RUBRIC.md) để biết cách chấm. Theo dõi tiến độ bằng [CHECKPOINTS.md](CHECKPOINTS.md), đọc [RULES.md](RULES.md) và dùng [mẫu báo cáo cá nhân](report/individual/03350_HoangDuyVuong.md).
 
 **Sao chép lệnh.** Lấy lệnh từ bản Markdown hoặc dùng nút **Copy** trong bản HTML. Khi sao chép từ PDF, lệnh dài có thể bị tách thành nhiều dòng.
 
@@ -243,7 +243,7 @@ python scripts/pp_prelabel.py --data "<Data-VF>" --frames "d14_<ID>/frames_A.txt
 
 ### Kiểm tra file và số đo tập A (1:45 → 1:55 · 10 phút)
 
-Kiểm tra có đủ `frames_A.txt`, `frames_B.txt`, `pred_A.json` và `ref_A.json` trong `d14_<ID>/`. Số hộp xuất ra phải khớp **Items** trên từng frame CVAT. Ghi lại số xóa, thêm, sửa và chi phí của cấu hình gốc để dùng ở bước 5b. Trong 10 phút nghỉ, sao chép [mẫu báo cáo](report/individual/MSSV_HoTen.md) thành `report/individual/<MSSV>_<HoTen>.md`.
+Kiểm tra có đủ `frames_A.txt`, `frames_B.txt`, `pred_A.json` và `ref_A.json` trong `d14_<ID>/`. Số hộp xuất ra phải khớp **Items** trên từng frame CVAT. Ghi lại số xóa, thêm, sửa và chi phí của cấu hình gốc để dùng ở bước 5b. Trong 10 phút nghỉ, sao chép [mẫu báo cáo](report/individual/03350_HoangDuyVuong.md) thành `report/individual/<MSSV>_<HoTen>.md`.
 
 ## Pha 3 — Ghi dự đoán, chạy sweep và so sánh trên tập A (1:55 → 2:25 · 30 phút)
 

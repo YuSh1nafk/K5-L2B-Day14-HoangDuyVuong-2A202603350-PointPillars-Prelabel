@@ -285,7 +285,7 @@ class TestStudentGuideDeliverables(unittest.TestCase):
             "RUBRIC.md",
             "CHECKPOINTS.md",
             "RULES.md",
-            "report/individual/MSSV_HoTen.md",
+            "report/individual/03350_HoangDuyVuong.md",
         ):
             self.assertTrue((REPO_ROOT / rel).is_file(), f"Missing {rel}")
 
@@ -304,7 +304,7 @@ class TestStudentGuideDeliverables(unittest.TestCase):
             "RUBRIC.md",
             "CHECKPOINTS.md",
             "RULES.md",
-            "report/individual/MSSV_HoTen.md",
+            "report/individual/03350_HoangDuyVuong.md",
             "Set-ExecutionPolicy",
             "$env:PYTHONUTF8",
             "[--org <SLUG>]",

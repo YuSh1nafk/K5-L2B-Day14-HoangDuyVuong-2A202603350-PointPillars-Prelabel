@@ -28,7 +28,7 @@ Bài **cá nhân**. Mỗi học viên nộp **link tới commit bài nộp** tro
 | `d14_<ID>/pred_B.json` | 7 | Pre-label tập B bằng cấu hình đã tune |
 | `d14_<ID>/compare/*.jpg` | 8 | Ảnh trước/sau, ít nhất ảnh bạn dùng trong báo cáo |
 | `d14_<ID>/ref_B.json` | 9 | **Nhãn 12 frame tập B đã sửa xong** (sản phẩm chính) |
-| `report/individual/<MSSV>_<HoTen>.md` | 5b, 8 | Báo cáo cá nhân, theo template [`report/individual/MSSV_HoTen.md`](report/individual/MSSV_HoTen.md) |
+| `report/individual/<MSSV>_<HoTen>.md` | 5b, 8 | Báo cáo cá nhân, theo template [`report/individual/03350_HoangDuyVuong.md`](report/individual/03350_HoangDuyVuong.md) |
 
 Không commit: thư mục dữ liệu `Data-VF`, `third_party/`, mật khẩu CVAT, file `.env`. Thư mục ảnh `d14_<ID>/png_*` đã được bỏ qua sẵn trong `.gitignore`.
 
